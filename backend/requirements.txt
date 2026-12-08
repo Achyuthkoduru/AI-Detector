@@ -1,0 +1,17 @@
+torch
+torchvision
+torchaudio
+transformers
+timm
+opencv-python
+librosa
+soundfile
+fastapi
+uvicorn[standard]
+python-multipart
+pillow
+numpy
+c2pa-python>=0.39.0
+invisible-watermark>=0.2.0
+audioseal>=0.1.4
+mutagen>=1.47.0
