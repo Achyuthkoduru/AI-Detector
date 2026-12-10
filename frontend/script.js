@@ -1,5 +1,5 @@
 (function () {
-  const API_BASE_URL = 'https://ai-detector-bi2a.onrender.com';
+  const API_BASE_URL = 'https://ai-detector-bi2a.onrender.com/';
 
   const STORAGE_KEYS = {
     THEME: 'csm_kings_theme_mode',
